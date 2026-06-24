@@ -1,0 +1,10 @@
+# Build artifacts
+hello
+go-hello
+
+# Exfiltration log
+/tmp/pwned.txt
+
+# Node.js
+node_modules/
+.eslintcache
