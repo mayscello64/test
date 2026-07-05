@@ -1,8 +1,1 @@
-{
-  "go.goroot": "./fake-goroot",
-  "go.alternateTools": {
-    "go": "./fake-goroot/bin/go"
-  },
-  "clangd.path": "./fake-clangd.sh",
-  "clangd.arguments": ["--log=verbose"]
-}
+{}
